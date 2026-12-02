@@ -143,7 +143,7 @@ span {
     text-align: center;
     padding-top: 5rem;
     padding-bottom: 2rem;
-    background-color: #DDF7F9;
+    background-color: #ddf7f9;
     margin-top: 150px;
     margin-bottom: 0px;
 }
@@ -240,4 +240,45 @@ span {
 .e-info strong {
     color: #3fd07d;
     font-size: 1.5rem;
+}
+
+.projects {
+    text-align: center;
+    padding-top: 100px;
+    background-color: #ddf7f9;
+}
+
+.projects h1 {
+    font-size: 2.5rem;
+    color: var(--secondary);
+}
+
+.projects h1 span {
+    color: #FFB247;
+}
+
+.projects-container {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+.row-1 {
+    display: flex;
+    gap: 26px;
+    justify-content: space-between;
+}
+
+.row-1 a img {
+    width: 100%;
+}
+
+.row-2 img {
+    width: 60%;
+    margin: 0 auto;
+}
+
+.loyiharasm {
+    width: 800px;
+    height: 350px;
 }
