@@ -243,14 +243,16 @@ span {
 }
 
 .projects {
-    text-align: center;
     padding-top: 100px;
     background-color: #ddf7f9;
+    padding-bottom: 100px;
 }
 
 .projects h1 {
     font-size: 2.5rem;
     color: var(--secondary);
+    text-align: center;
+    margin-bottom: 20px;
 }
 
 .projects h1 span {
@@ -273,12 +275,63 @@ span {
     width: 100%;
 }
 
-.row-2 img {
-    width: 60%;
-    margin: 0 auto;
+.row-1 a, .row-2 a  {
+    background-color: #FFB247;
+    text-decoration: none;
 }
 
-.loyiharasm {
-    width: 800px;
-    height: 350px;
+.row-1 a span, .row-2 a span {
+color: #000;
+font-weight: bold;
+font-size: 1.5rem;
+}
+
+.row-2 {
+    display: flex;
+    justify-content: center;
+}
+
+.row-2 span {
+    display: block;
+}
+
+.row-2 img {
+        width: 600px;
+}
+
+.contact {
+    background-color: #f4f9fb;
+}
+
+.contact {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--secondary);
+    margin-bottom: 20px;
+}
+
+.contact h1 span {
+    color: var(--primary);
+}
+
+.contact-container {
+    width: 900px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 19px 0;
+    box-shadow: -4px -3px 22px -3px rgba(0, 0, 0, 0.48);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form input {
+    width: 400px;
+    padding: 10px   
+    
 }
